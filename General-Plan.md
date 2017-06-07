@@ -1,0 +1,2 @@
+## Basic Story  
+There is an old and abandoned mansion on top of a hill in footown. Inside there is a very valuable ruby, but it is cursed. The previous owner has turned into a vicious ghost who haunts the mansion and attacks everyone inside, while the mansion itself no longer seems to follow normal laws of space with some rooms looping into themselves or leading to rooms on different floors.
